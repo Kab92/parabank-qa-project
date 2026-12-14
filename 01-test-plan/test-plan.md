@@ -1,11 +1,10 @@
 # Plan de test - ParaBank
-
 ## 1. Introduction
 - **Objectif**: Valider le bon fonctionnement de l'application bancaire ParaBank
 - **Application testée**: ParaBank (https://parabank.parasoft.com)
-- **Auteur**: [Smiytek]
+- **Auteur**: [Abdelaziz]
 - **Date**: Décembre 2026
-
+  
 ## 2. Périmètre
 **Inclus:**
 - Inscription (Register) et Connexion (Login)
@@ -39,7 +38,7 @@
 - Gestion des tests: Excel / Google Sheets
 - Gestion des bugs: Jira ou GitHub Issues
 - API: Postman
-- Automatisation: Playwright
+- Automatisation: Robot Framework
 - Versioning: GitHub
 
 ## 6. Risques
